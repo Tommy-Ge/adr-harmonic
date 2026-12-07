@@ -1,0 +1,53 @@
+{
+  "stability": {
+    "median_pairwise_rho_between_seeds": 0.8723114654888682,
+    "pairwise_rho_range": [
+      0.8262660465227583,
+      0.8978933845491026
+    ],
+    "top10_overlap_with_paper_median": 7.0,
+    "top10_overlap_range": [
+      6,
+      9
+    ],
+    "bottom10_overlap_with_paper_median": 5.0,
+    "bottom10_overlap_range": [
+      3,
+      7
+    ],
+    "top10_of_paper_in_top10_of_20seed_mean": 8,
+    "bottom10_of_paper_in_bottom10_of_20seed_mean": 7,
+    "rho_coherence_per_seed_range": [
+      0.7019114829233893,
+      0.7386982178033878
+    ],
+    "below_0.5_paper_split": 36,
+    "below_0.5_20seed_mean": 22,
+    "paper_36_still_below_0.5": 15,
+    "below_0.5_in_every_seed": 3,
+    "significantly_below_chance_fdr05": 0,
+    "smallest_p_below_chance": 0.0020943219399387034
+  },
+  "connectivity": {
+    "neff_median": 59.42650148440826,
+    "neff_range": [
+      0.65,
+      200.34919864480767
+    ],
+    "test_drugs_without_path_to_training_per_fold": [
+      0,
+      2
+    ],
+    "partial_rho_auroc_degree_gap_given_coherence": -0.3024909686125908,
+    "rho_coherence_degree_gap": 0.6576987200977333,
+    "rho_degree_neff": 0.8827069288954255,
+    "rho_neff_score_spread_fold1": -0.8909223419001391,
+    "rho_auroc_neff_gap": 0.3768814499552485,
+    "partial_rho_auroc_neff_gap_given_coherence": -0.12625242566451436,
+    "rho_auroc_degree_gap": 0.35430165423169596,
+    "median_neff_gap_auroc_below_0.5": 0.0008553451844718618,
+    "median_neff_gap_auroc_at_least_0.5": 0.0765403712155181,
+    "share_below_0.5_with_negative_neff_gap": 0.5,
+    "share_other_with_negative_neff_gap": 0.1350210970464135
+  }
+}

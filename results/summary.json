@@ -1,0 +1,224 @@
+{
+  "shared_drugs": 777,
+  "drugs": 536,
+  "side_effects": 5599,
+  "edges_ge_thr": 2416,
+  "components_thr": 41,
+  "largest_thr": 407,
+  "nonzero_pairs": 36726,
+  "components_all": 3,
+  "evaluated_se": 2752,
+  "evaluations": 10146,
+  "auroc": 0.6701968027160087,
+  "auprc": 0.20994108682917043,
+  "auroc_fold_range": [
+    0.6616842995224266,
+    0.6851185471889014
+  ],
+  "auprc_fold_range": [
+    0.19164816170329166,
+    0.23287234323316827
+  ],
+  "mean_prevalence": 0.06435136655231678,
+  "knn_best_k": 10,
+  "knn_auroc": 0.6274271975332278,
+  "knn_auprc": 0.17068916502608944,
+  "fmax_annotated": 0.46610001722212047,
+  "fmax_thresholds_annotated": [
+    0.27,
+    0.28,
+    0.26,
+    0.3,
+    0.28
+  ],
+  "f_other_folds_annotated": 0.46412062455742353,
+  "knn_fmax_annotated": 0.4593379324763352,
+  "knn_fmax_thresholds_annotated": [
+    0.21,
+    0.21,
+    0.21,
+    0.31,
+    0.31
+  ],
+  "fmax_all": 0.46610001722212047,
+  "fmax_thresholds_all": [
+    0.27,
+    0.28,
+    0.26,
+    0.3,
+    0.28
+  ],
+  "f_other_folds_all": 0.46412062455742353,
+  "knn_fmax_all": 0.4593379324763352,
+  "knn_fmax_thresholds_all": [
+    0.21,
+    0.21,
+    0.21,
+    0.31,
+    0.31
+  ],
+  "drugs_without_any_se": 0,
+  "perm_auroc": 0.5117839447635941,
+  "perm_auprc": 0.10653421977993224,
+  "perm_fmax": 0.41945480650153033,
+  "n_pairs": 143380,
+  "rho_pairs": 0.18235506774383742,
+  "common_se": 341,
+  "common_share": 0.6302356020942408,
+  "n_profiles": 2596,
+  "ranked": 970,
+  "n_pos_range": [
+    10,
+    475
+  ],
+  "n_pos_median": 34.0,
+  "rho_npos_auprc": 0.6900516529580805,
+  "rho_npos_auroc": -0.09502147683281584,
+  "auroc_range": [
+    0.2798395962158448,
+    0.9638003663003663
+  ],
+  "auroc_median": 0.6717137518836941,
+  "auroc_iqr": [
+    0.6149682264683501,
+    0.7437101712720557
+  ],
+  "significant": 742,
+  "below_half": 36,
+  "rho_coherence": 0.7258637672943699,
+  "p_coherence": 1.716099675962712e-159,
+  "rho_within": 0.6434862718429095,
+  "rho_between": 0.20176216203316766,
+  "q4_within": 0.06330872467377802,
+  "q4_between": 0.03155932079569432,
+  "q4_sig": 0.9917695473251029,
+  "q1_within": 0.032217449662234866,
+  "q1_between": 0.029008805469341772,
+  "q1_sig": 0.26337448559670784,
+  "with_gene": 881,
+  "rho_genes": 0.5189222373833304,
+  "top10": [
+    {
+      "side_effect": "ARTERIOSPASM CORONARY",
+      "n_pos": 10,
+      "auroc_mean": 0.9638003663003663,
+      "n_assoc_genes": 7
+    },
+    {
+      "side_effect": "PAROTID SWELLING",
+      "n_pos": 12,
+      "auroc_mean": 0.9525586834335312,
+      "n_assoc_genes": 19
+    },
+    {
+      "side_effect": "SEROTONIN SYNDROME",
+      "n_pos": 25,
+      "auroc_mean": 0.9394996171732324,
+      "n_assoc_genes": 24
+    },
+    {
+      "side_effect": "PROTRUSION TONGUE",
+      "n_pos": 13,
+      "auroc_mean": 0.931678553868862,
+      "n_assoc_genes": 25
+    },
+    {
+      "side_effect": "VENOUS THROMBOEMBOLISM",
+      "n_pos": 15,
+      "auroc_mean": 0.927052427163415,
+      "n_assoc_genes": 34
+    },
+    {
+      "side_effect": "SUPERINFECTION",
+      "n_pos": 11,
+      "auroc_mean": 0.9194097726173197,
+      "n_assoc_genes": 10
+    },
+    {
+      "side_effect": "MYELOSUPPRESSION",
+      "n_pos": 12,
+      "auroc_mean": 0.9193833943833944,
+      "n_assoc_genes": 69
+    },
+    {
+      "side_effect": "SKIN STRIAE",
+      "n_pos": 16,
+      "auroc_mean": 0.9166308201243494,
+      "n_assoc_genes": 12
+    },
+    {
+      "side_effect": "TARDIVE DYSKINESIA",
+      "n_pos": 31,
+      "auroc_mean": 0.9165542633646574,
+      "n_assoc_genes": 47
+    },
+    {
+      "side_effect": "DRUG TOLERANCE",
+      "n_pos": 10,
+      "auroc_mean": 0.9097137709172625,
+      "n_assoc_genes": 19
+    }
+  ],
+  "bottom10": [
+    {
+      "side_effect": "XEROPHTHALMIA",
+      "n_pos": 15,
+      "auroc_mean": 0.4209085143491359,
+      "n_assoc_genes": 3
+    },
+    {
+      "side_effect": "TASTE BITTER",
+      "n_pos": 17,
+      "auroc_mean": 0.4185460288173024,
+      "n_assoc_genes": 0
+    },
+    {
+      "side_effect": "CARCINOMA OF LUNG",
+      "n_pos": 10,
+      "auroc_mean": 0.41643826343526574,
+      "n_assoc_genes": 22
+    },
+    {
+      "side_effect": "TASTE ALTERED",
+      "n_pos": 12,
+      "auroc_mean": 0.4111262931060513,
+      "n_assoc_genes": 1
+    },
+    {
+      "side_effect": "SKIN INFECTION",
+      "n_pos": 10,
+      "auroc_mean": 0.4007346741309005,
+      "n_assoc_genes": 0
+    },
+    {
+      "side_effect": "EYE SWELLING",
+      "n_pos": 20,
+      "auroc_mean": 0.38617396473152366,
+      "n_assoc_genes": 0
+    },
+    {
+      "side_effect": "CONGENITAL ANOMALY",
+      "n_pos": 13,
+      "auroc_mean": 0.3828152571794014,
+      "n_assoc_genes": 2
+    },
+    {
+      "side_effect": "PARESIS",
+      "n_pos": 21,
+      "auroc_mean": 0.3789351171704113,
+      "n_assoc_genes": 0
+    },
+    {
+      "side_effect": "SWELLING FACE",
+      "n_pos": 22,
+      "auroc_mean": 0.32202112673659344,
+      "n_assoc_genes": 0
+    },
+    {
+      "side_effect": "CONGENITAL EYE DISORDER",
+      "n_pos": 13,
+      "auroc_mean": 0.2798395962158448,
+      "n_assoc_genes": 0
+    }
+  ]
+}
