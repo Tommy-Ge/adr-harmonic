@@ -88,11 +88,13 @@ not sampling variability of drugs.
 - **The per-ADR ranking is only moderately stable.** Between two partitions, per-ADR AUROC agrees with a
   median ρ of 0.87. Of the paper's top 10 ADRs, a median of 7 stay in the top 10 on another partition (range
   6–9). Of its bottom 10, only a median of 5 stay (range 3–7).
-- **Most "below-chance" ADRs are partition noise.** 36 ranked ADRs have mean AUROC < 0.5 on the paper's
-  split, but only 22 do once AUROC is averaged over 20 partitions. Only 15 of the paper's 36 remain below
-  0.5, and only 3 are below 0.5 on every partition. None is significantly worse than chance (one-sided
-  Mann–Whitney on out-of-fold scores, BH-FDR < 0.05; smallest raw p = 0.002). With 10 positive drugs, each
-  test fold holds only about 2, so a single partition's AUROC for such ADRs is very noisy.
+- **Which ADRs fall below chance depends strongly on the partition.** 36 ranked ADRs have mean AUROC < 0.5
+  on the paper's split, but only 22 do once AUROC is averaged over 20 partitions. Only 15 of the paper's 36
+  remain below 0.5, and only 3 are below 0.5 on every partition. None is significantly worse than chance
+  (one-sided Mann–Whitney on out-of-fold scores, BH-FDR < 0.05; smallest raw p = 0.002). With 10 positive
+  drugs, each test fold holds only about 2, so a single partition's AUROC for such ADRs varies a lot. All
+  partitions use the same drugs, so this measures sensitivity to the split; it does not establish why these
+  ADRs are poorly predicted.
 
 ### 2. Does drug connectivity bias the scores?
 
@@ -123,13 +125,12 @@ drugs are hubs are predicted *worse*, as expected if hub scores are flattened to
 *Null-standardised* rescales each harmonic score by its exact mean and standard deviation under random
 permutation of the training labels (`model.harmonic_standardised`). It has no tuning parameter.
 
-- **It raises AUPRC by 18% on all 20 partitions**: 0.213 → 0.252 overall, and 0.267 → 0.314 on the 970 ranked
-  ADRs. Target coherence vs AUROC rises from ρ = 0.76 to 0.79. Overall AUROC changes by only −0.004, and the
+- **Mean AUPRC rises by 18%, with an increase on every one of the 20 partitions**: 0.213 → 0.252 overall
+  (means over partitions), and 0.267 → 0.314 on the 970 ranked ADRs. Target coherence vs AUROC rises from ρ = 0.76 to 0.79. Overall AUROC changes by only −0.004, and the
   loss comes from the rarest ADRs (2–4 drugs: 0.659 → 0.633). For ADRs with 10 or more drugs, AUROC rises
   slightly (`results/extension/by_frequency.csv`).
 - **It does not rescue the below-chance ADRs** (22 → 26). So correcting for connectivity mostly improves how
-  precisely the top-scored drugs are identified. It does not explain the poorly predicted ADRs, most of which
-  were noise to begin with.
+  precisely the top-scored drugs are identified; it does not account for the poorly predicted ADRs.
 - Thresholding the graph, as in the authors' own code option, and symmetric degree normalisation (LGC) both
   hurt.
 
